@@ -9,7 +9,7 @@ VS Code-inspired tmux theme with `dark` and `light` variants.
 1. Add the plugin to the list of TPM plugins in `.tmux.conf`:
 
 ```tmux
-set -g @plugin 'flrnd/tmux-vscode-theme'
+set -g @plugin 'flrnd/tmux-vscode'
 ```
 
 2. Hit `prefix + I` to fetch the plugin and source it.
@@ -19,13 +19,13 @@ set -g @plugin 'flrnd/tmux-vscode-theme'
 1. Clone the repo locally:
 
 ```bash
-git clone https://github.com/flrnd/tmux-vscode-theme ~/.tmux/plugins/tmux-vscode-theme
+git clone https://github.com/flrnd/tmux-vscode ~/.tmux/plugins/tmux-vscode
 ```
 
 2. Add this line to the bottom of your `~/.tmux.conf`:
 
 ```tmux
-run-shell "~/.tmux/plugins/tmux-vscode-theme/vscode.tmux"
+run-shell "~/.tmux/plugins/tmux-vscode/vscode.tmux"
 ```
 
 3. Reload `~/.tmux.conf`:
