@@ -2,7 +2,7 @@
 
 CURRENT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 THEME_BASE_CONFIG_FILE="theme_base.conf"
-LAYOUT_CONFIG_FILE="layouts/nerd_font.conf"
+STATUS_BAR_CONFIG_FILE="status_bar.conf"
 THEME_VARIANT_OPTION="@vscode_theme"
 DEFAULT_THEME_VARIANT="dark"
 
@@ -43,13 +43,13 @@ main() {
 
   tmux source-file "$CURRENT_DIR/$theme_file"
   tmux source-file "$CURRENT_DIR/$THEME_BASE_CONFIG_FILE"
-  tmux source-file "$CURRENT_DIR/$LAYOUT_CONFIG_FILE"
-
-  unset CURRENT_DIR
-  unset THEME_BASE_CONFIG_FILE
-  unset LAYOUT_CONFIG_FILE
-  unset THEME_VARIANT_OPTION
-  unset DEFAULT_THEME_VARIANT
+  tmux source-file "$CURRENT_DIR/$STATUS_BAR_CONFIG_FILE"
+  tmux set-environment -gru vscode_primary
+  tmux set-environment -gru vscode_text
+  tmux set-environment -gru vscode_muted
+  tmux set-environment -gru vscode_status_bg
+  tmux set-environment -gru vscode_border
+  tmux set-environment -gru vscode_border_active
 }
 
 main
