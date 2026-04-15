@@ -48,10 +48,6 @@ Use the Light+ variant with:
 set -g @vscode_theme 'light'
 ```
 
-## Requirements
-
-- A Nerd Font is expected. The theme uses powerline glyphs in the status bar.
-
 ## Preview
 
 Dark variant:
@@ -61,12 +57,6 @@ Dark variant:
 Light variant:
 
 <p align="center"><img src="./screenshots/light.png"/></p>
-
-## Plugin support
-
-### [tmux-prefix-highlight](https://github.com/tmux-plugins/tmux-prefix-highlight)
-
-Highlights tmux prefix status and integrates with the theme colors.
 
 ## License
 
