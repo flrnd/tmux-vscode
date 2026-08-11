@@ -25,12 +25,12 @@ resolve_theme_file() {
   local theme_variant="$1"
 
   case "$theme_variant" in
-    light)
-      printf '%s\n' "themes/light.conf"
-      ;;
-    dark|*)
-      printf '%s\n' "themes/dark.conf"
-      ;;
+  light)
+    printf '%s\n' "themes/light.conf"
+    ;;
+  dark | *)
+    printf '%s\n' "themes/dark.conf"
+    ;;
   esac
 }
 
@@ -44,12 +44,6 @@ main() {
   tmux source-file "$CURRENT_DIR/$theme_file"
   tmux source-file "$CURRENT_DIR/$THEME_BASE_CONFIG_FILE"
   tmux source-file "$CURRENT_DIR/$STATUS_BAR_CONFIG_FILE"
-  tmux set-environment -gru vscode_primary
-  tmux set-environment -gru vscode_text
-  tmux set-environment -gru vscode_muted
-  tmux set-environment -gru vscode_status_bg
-  tmux set-environment -gru vscode_border
-  tmux set-environment -gru vscode_border_active
 }
 
 main
